@@ -3,421 +3,666 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>GlowCare — Skincare & Beauty</title>
-  <link rel="stylesheet" href="glowcare.css" />
+  <title>SkillKart – Learn. Grow. Thrive.</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
 </head>
 <body>
 
-  <!-- ═══════════════════════════════════════
-       NAVBAR
-  ═══════════════════════════════════════ -->
-  <nav class="navbar">
-    <a href="#" class="logo">Glow<span>Care</span></a>
-    <ul class="nav-links">
-      <li><a href="#features">About</a></li>
-      <li><a href="#products">Shop</a></li>
-      <li><a href="#routine">Routine</a></li>
-      <li><a href="#testimonials">Reviews</a></li>
-    </ul>
-    <div class="nav-actions">
-      <button class="btn-nav">Shop Now</button>
+  <!-- ===== TOP ANNOUNCEMENT BAR ===== -->
+  <div class="announce-bar">
+    🎉 New Year Sale — Up to <strong>80% OFF</strong> on all courses! Use code: <span>SKILL80</span>
+    <button class="close-bar" onclick="this.parentElement.style.display='none'">✕</button>
+  </div>
+
+  <!-- ===== HEADER / NAVBAR ===== -->
+  <header class="header">
+    <div class="header-top">
+      <div class="logo">
+        <span class="logo-icon">🛒</span>
+        <span class="logo-text">Skill<span class="logo-accent">Kart</span></span>
+      </div>
+
+      <div class="search-bar">
+        <select class="search-category">
+          <option>All Categories</option>
+          <option>Web Dev</option>
+          <option>Design</option>
+          <option>Data Science</option>
+          <option>Marketing</option>
+        </select>
+        <input type="text" placeholder="Search for courses, skills, instructors..." />
+        <button class="search-btn"><i class="fas fa-search"></i></button>
+      </div>
+
+      <div class="header-actions">
+        <a href="#" class="action-link"><i class="fas fa-heart"></i><span>Wishlist</span></a>
+        <a href="#" class="action-link cart-link">
+          <i class="fas fa-shopping-cart"></i><span>Cart</span>
+          <span class="cart-badge">3</span>
+        </a>
+        <a href="#" class="btn-login">Login</a>
+        <a href="#" class="btn-signup">Sign Up</a>
+      </div>
     </div>
-  </nav>
 
+    <nav class="nav-bar">
+      <ul class="nav-links">
+        <li><a href="#"><i class="fas fa-th"></i> All Courses</a></li>
+        <li><a href="#">Web Development</a></li>
+        <li><a href="#">Data Science</a></li>
+        <li><a href="#">UI/UX Design</a></li>
+        <li><a href="#">Digital Marketing</a></li>
+        <li><a href="#">Cybersecurity</a></li>
+        <li><a href="#">AI & Machine Learning</a></li>
+        <li class="nav-highlight"><a href="#">🔥 Free Courses</a></li>
+      </ul>
+    </nav>
+  </header>
 
-  <!-- ═══════════════════════════════════════
-       HERO
-  ═══════════════════════════════════════ -->
+  <!-- ===== HERO BANNER ===== -->
   <section class="hero">
-    <div class="hero-text">
-      <div class="hero-badge">New Arrivals 2025</div>
-      <h1 class="hero-title">
-        Reveal Your<br><em>Natural Glow</em><br>Every Day
-      </h1>
-      <p class="hero-desc">
-        Discover a curated collection of clean, science-backed skincare rituals
-        crafted to nourish, protect, and illuminate your unique skin.
-      </p>
-      <div class="hero-cta">
-        <a href="#products" class="btn-primary">Explore Products</a>
-        <a href="#routine" class="btn-outline">My Skin Quiz</a>
-      </div>
-      <div class="hero-stats">
-        <div>
-          <div class="stat-num">50K+</div>
-          <div class="stat-label">Happy Customers</div>
-        </div>
-        <div>
-          <div class="stat-num">100%</div>
-          <div class="stat-label">Clean Ingredients</div>
-        </div>
-        <div>
-          <div class="stat-num">4.9★</div>
-          <div class="stat-label">Avg. Rating</div>
+    <div class="hero-slides">
+      <!-- Slide 1 -->
+      <div class="hero-slide active" style="background-image: linear-gradient(90deg, rgba(15,23,42,0.85) 50%, transparent 100%), url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1400&q=80'); background-size: cover; background-position: center;">
+        <div class="hero-content">
+          <span class="hero-tag">🚀 Most Popular</span>
+          <h1>Master Web Development<br/>From Zero to Hero</h1>
+          <p>Join 2M+ learners building real-world projects with HTML, CSS, JavaScript, React & Node.js</p>
+          <div class="hero-meta">
+            <span><i class="fas fa-star"></i> 4.9 Rating</span>
+            <span><i class="fas fa-users"></i> 2,45,000 Students</span>
+            <span><i class="fas fa-clock"></i> 120 Hours</span>
+          </div>
+          <div class="hero-price">
+            <span class="price-now">₹599</span>
+            <span class="price-old">₹3,999</span>
+            <span class="price-off">85% OFF</span>
+          </div>
+          <div class="hero-btns">
+            <a href="#" class="btn-primary">Enroll Now</a>
+            <a href="#" class="btn-ghost">Preview Course</a>
+          </div>
         </div>
       </div>
     </div>
 
-    <div class="hero-visual">
-      <div class="hero-img-frame">
-        <div class="hero-img-blob"></div>
-        <img
-          class="hero-img-main"
-          src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=760&auto=format&fit=crop&q=80"
-          alt="Skincare products arranged beautifully"
-        />
-        <div class="hero-float-card card-1">
-          <div class="float-icon pink">🌸</div>
-          <div>
-            <div class="float-label">Petal Serum</div>
-            <div class="float-sub">Best Seller · 4.9 ★</div>
+    <!-- Slide Indicators -->
+    <div class="hero-dots">
+      <span class="dot active"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+  </section>
+
+  <!-- ===== STATS STRIP ===== -->
+  <div class="stats-strip">
+    <div class="stat"><span class="stat-num">10M+</span><span class="stat-label">Learners</span></div>
+    <div class="stat-divider"></div>
+    <div class="stat"><span class="stat-num">5,000+</span><span class="stat-label">Courses</span></div>
+    <div class="stat-divider"></div>
+    <div class="stat"><span class="stat-num">500+</span><span class="stat-label">Expert Instructors</span></div>
+    <div class="stat-divider"></div>
+    <div class="stat"><span class="stat-num">₹299</span><span class="stat-label">Avg. Course Price</span></div>
+    <div class="stat-divider"></div>
+    <div class="stat"><span class="stat-num">4.8★</span><span class="stat-label">Avg. Rating</span></div>
+  </div>
+
+  <!-- ===== CATEGORY PILLS ===== -->
+  <section class="category-section container">
+    <h2 class="section-title">Browse <span>Top Categories</span></h2>
+    <div class="category-grid">
+      <a href="#" class="cat-card">
+        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=300&q=80" alt="Web Dev"/>
+        <div class="cat-overlay"><i class="fas fa-code"></i><span>Web Development</span><em>1,200+ Courses</em></div>
+      </a>
+      <a href="#" class="cat-card">
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=300&q=80" alt="Data Science"/>
+        <div class="cat-overlay"><i class="fas fa-chart-bar"></i><span>Data Science</span><em>850+ Courses</em></div>
+      </a>
+      <a href="#" class="cat-card">
+        <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=300&q=80" alt="UI UX Design"/>
+        <div class="cat-overlay"><i class="fas fa-paint-brush"></i><span>UI/UX Design</span><em>620+ Courses</em></div>
+      </a>
+      <a href="#" class="cat-card">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=300&q=80" alt="Digital Marketing"/>
+        <div class="cat-overlay"><i class="fas fa-bullhorn"></i><span>Digital Marketing</span><em>430+ Courses</em></div>
+      </a>
+      <a href="#" class="cat-card">
+        <img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=300&q=80" alt="Cybersecurity"/>
+        <div class="cat-overlay"><i class="fas fa-shield-alt"></i><span>Cybersecurity</span><em>310+ Courses</em></div>
+      </a>
+      <a href="#" class="cat-card">
+        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=300&q=80" alt="AI ML"/>
+        <div class="cat-overlay"><i class="fas fa-brain"></i><span>AI & ML</span><em>540+ Courses</em></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== FLASH DEAL BANNER ===== -->
+  <section class="flash-deal container">
+    <div class="flash-left">
+      <div class="flash-badge">⚡ Flash Deal</div>
+      <h2>Today's Top Deal</h2>
+      <p>Complete Python Bootcamp — From Beginner to Expert</p>
+      <div class="flash-meta">
+        <span><i class="fas fa-star"></i> 4.8 (32,000 reviews)</span>
+        <span><i class="fas fa-users"></i> 1,80,000 students</span>
+      </div>
+      <div class="flash-price">
+        <strong>₹499</strong> <del>₹3,499</del> <span>86% OFF</span>
+      </div>
+      <div class="flash-timer">
+        <div class="timer-box"><span id="hours">08</span><label>Hrs</label></div>
+        <div class="timer-sep">:</div>
+        <div class="timer-box"><span id="mins">34</span><label>Min</label></div>
+        <div class="timer-sep">:</div>
+        <div class="timer-box"><span id="secs">21</span><label>Sec</label></div>
+      </div>
+      <a href="#" class="btn-primary">Grab This Deal</a>
+    </div>
+    <div class="flash-right">
+      <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&q=80" alt="Python Course"/>
+      <div class="flash-img-badge">Best Seller</div>
+    </div>
+  </section>
+
+  <!-- ===== TRENDING COURSES ===== -->
+  <section class="courses-section container">
+    <div class="section-header">
+      <h2 class="section-title">🔥 Trending <span>Courses</span></h2>
+      <a href="#" class="view-all">View All <i class="fas fa-arrow-right"></i></a>
+    </div>
+
+    <div class="filter-tabs">
+      <button class="filter-btn active">All</button>
+      <button class="filter-btn">Web Dev</button>
+      <button class="filter-btn">Design</button>
+      <button class="filter-btn">Data Science</button>
+      <button class="filter-btn">Marketing</button>
+    </div>
+
+    <div class="courses-grid">
+
+      <!-- Card 1 -->
+      <div class="course-card">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1593720213428-28a5b9e94613?w=400&q=80" alt="React Course"/>
+          <span class="card-badge bestseller">Best Seller</span>
+          <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+          <div class="card-hover-overlay">
+            <a href="#" class="btn-enroll">Enroll Now</a>
+            <a href="#" class="btn-preview">Preview</a>
           </div>
         </div>
-        <div class="hero-float-card card-2">
-          <div class="float-icon cream">✦</div>
-          <div>
-            <div class="float-label">Dermatologist Tested</div>
-            <div class="float-sub">All skin types</div>
+        <div class="card-body">
+          <span class="card-category">Web Development</span>
+          <h3 class="card-title">The Complete React Developer Course 2025</h3>
+          <p class="card-instructor"><i class="fas fa-user-tie"></i> Arjun Sharma</p>
+          <div class="card-rating">
+            <span class="rating-num">4.9</span>
+            <span class="stars">★★★★★</span>
+            <span class="reviews">(18,402)</span>
           </div>
+          <div class="card-meta">
+            <span><i class="fas fa-clock"></i> 42 hrs</span>
+            <span><i class="fas fa-signal"></i> All Levels</span>
+            <span><i class="fas fa-certificate"></i> Certificate</span>
+          </div>
+          <div class="card-footer">
+            <div class="price-wrap">
+              <span class="price">₹499</span>
+              <span class="price-strike">₹3,499</span>
+              <span class="discount">85% off</span>
+            </div>
+            <button class="btn-cart"><i class="fas fa-cart-plus"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="course-card">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1587440871875-191322ee64b0?w=400&q=80" alt="UI UX Design"/>
+          <span class="card-badge new">New</span>
+          <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+          <div class="card-hover-overlay">
+            <a href="#" class="btn-enroll">Enroll Now</a>
+            <a href="#" class="btn-preview">Preview</a>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-category">UI/UX Design</span>
+          <h3 class="card-title">UI/UX Design Masterclass with Figma 2025</h3>
+          <p class="card-instructor"><i class="fas fa-user-tie"></i> Priya Nair</p>
+          <div class="card-rating">
+            <span class="rating-num">4.8</span>
+            <span class="stars">★★★★★</span>
+            <span class="reviews">(9,810)</span>
+          </div>
+          <div class="card-meta">
+            <span><i class="fas fa-clock"></i> 36 hrs</span>
+            <span><i class="fas fa-signal"></i> Beginner</span>
+            <span><i class="fas fa-certificate"></i> Certificate</span>
+          </div>
+          <div class="card-footer">
+            <div class="price-wrap">
+              <span class="price">₹399</span>
+              <span class="price-strike">₹2,999</span>
+              <span class="discount">87% off</span>
+            </div>
+            <button class="btn-cart"><i class="fas fa-cart-plus"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="course-card">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=400&q=80" alt="Data Science"/>
+          <span class="card-badge hot">Hot 🔥</span>
+          <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+          <div class="card-hover-overlay">
+            <a href="#" class="btn-enroll">Enroll Now</a>
+            <a href="#" class="btn-preview">Preview</a>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-category">Data Science</span>
+          <h3 class="card-title">Data Science & ML Bootcamp with Python</h3>
+          <p class="card-instructor"><i class="fas fa-user-tie"></i> Rahul Mehta</p>
+          <div class="card-rating">
+            <span class="rating-num">4.9</span>
+            <span class="stars">★★★★★</span>
+            <span class="reviews">(24,100)</span>
+          </div>
+          <div class="card-meta">
+            <span><i class="fas fa-clock"></i> 60 hrs</span>
+            <span><i class="fas fa-signal"></i> Intermediate</span>
+            <span><i class="fas fa-certificate"></i> Certificate</span>
+          </div>
+          <div class="card-footer">
+            <div class="price-wrap">
+              <span class="price">₹599</span>
+              <span class="price-strike">₹4,999</span>
+              <span class="discount">88% off</span>
+            </div>
+            <button class="btn-cart"><i class="fas fa-cart-plus"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="course-card">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=400&q=80" alt="Digital Marketing"/>
+          <span class="card-badge bestseller">Best Seller</span>
+          <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+          <div class="card-hover-overlay">
+            <a href="#" class="btn-enroll">Enroll Now</a>
+            <a href="#" class="btn-preview">Preview</a>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-category">Digital Marketing</span>
+          <h3 class="card-title">Complete Digital Marketing Masterclass 2025</h3>
+          <p class="card-instructor"><i class="fas fa-user-tie"></i> Sneha Kapoor</p>
+          <div class="card-rating">
+            <span class="rating-num">4.7</span>
+            <span class="stars">★★★★☆</span>
+            <span class="reviews">(15,300)</span>
+          </div>
+          <div class="card-meta">
+            <span><i class="fas fa-clock"></i> 28 hrs</span>
+            <span><i class="fas fa-signal"></i> All Levels</span>
+            <span><i class="fas fa-certificate"></i> Certificate</span>
+          </div>
+          <div class="card-footer">
+            <div class="price-wrap">
+              <span class="price">₹449</span>
+              <span class="price-strike">₹2,499</span>
+              <span class="discount">82% off</span>
+            </div>
+            <button class="btn-cart"><i class="fas fa-cart-plus"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="course-card">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1530819568329-97653eafbbfa?w=400&q=80" alt="Cybersecurity"/>
+          <span class="card-badge new">New</span>
+          <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+          <div class="card-hover-overlay">
+            <a href="#" class="btn-enroll">Enroll Now</a>
+            <a href="#" class="btn-preview">Preview</a>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-category">Cybersecurity</span>
+          <h3 class="card-title">Ethical Hacking & Cybersecurity Bootcamp</h3>
+          <p class="card-instructor"><i class="fas fa-user-tie"></i> Vikram Singh</p>
+          <div class="card-rating">
+            <span class="rating-num">4.8</span>
+            <span class="stars">★★★★★</span>
+            <span class="reviews">(7,650)</span>
+          </div>
+          <div class="card-meta">
+            <span><i class="fas fa-clock"></i> 50 hrs</span>
+            <span><i class="fas fa-signal"></i> Advanced</span>
+            <span><i class="fas fa-certificate"></i> Certificate</span>
+          </div>
+          <div class="card-footer">
+            <div class="price-wrap">
+              <span class="price">₹699</span>
+              <span class="price-strike">₹5,499</span>
+              <span class="discount">87% off</span>
+            </div>
+            <button class="btn-cart"><i class="fas fa-cart-plus"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="course-card">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=400&q=80" alt="AI Course"/>
+          <span class="card-badge hot">Hot 🔥</span>
+          <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+          <div class="card-hover-overlay">
+            <a href="#" class="btn-enroll">Enroll Now</a>
+            <a href="#" class="btn-preview">Preview</a>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-category">Artificial Intelligence</span>
+          <h3 class="card-title">ChatGPT & Generative AI Complete Course</h3>
+          <p class="card-instructor"><i class="fas fa-user-tie"></i> Anika Roy</p>
+          <div class="card-rating">
+            <span class="rating-num">4.9</span>
+            <span class="stars">★★★★★</span>
+            <span class="reviews">(31,200)</span>
+          </div>
+          <div class="card-meta">
+            <span><i class="fas fa-clock"></i> 22 hrs</span>
+            <span><i class="fas fa-signal"></i> All Levels</span>
+            <span><i class="fas fa-certificate"></i> Certificate</span>
+          </div>
+          <div class="card-footer">
+            <div class="price-wrap">
+              <span class="price">₹549</span>
+              <span class="price-strike">₹3,999</span>
+              <span class="discount">86% off</span>
+            </div>
+            <button class="btn-cart"><i class="fas fa-cart-plus"></i></button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== PROMO BANNERS ===== -->
+  <section class="promo-banners container">
+    <div class="promo-card promo-purple">
+      <div class="promo-text">
+        <h3>SkillKart Pro</h3>
+        <p>Unlimited access to 5,000+ courses for just <strong>₹999/year</strong></p>
+        <a href="#" class="btn-white">Get Pro Access</a>
+      </div>
+      <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=400&q=80" alt="Pro Plan"/>
+    </div>
+    <div class="promo-card promo-orange">
+      <div class="promo-text">
+        <h3>Teach on SkillKart</h3>
+        <p>Share your expertise and earn <strong>up to ₹1 Lakh/month</strong></p>
+        <a href="#" class="btn-white">Start Teaching</a>
+      </div>
+      <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=400&q=80" alt="Teach"/>
+    </div>
+  </section>
+
+  <!-- ===== TOP INSTRUCTORS ===== -->
+  <section class="instructors-section container">
+    <div class="section-header">
+      <h2 class="section-title">🎓 Top <span>Instructors</span></h2>
+      <a href="#" class="view-all">View All <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="instructors-grid">
+      <div class="instructor-card">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80" alt="Instructor"/>
+        <div class="instructor-info">
+          <h4>Arjun Sharma</h4>
+          <p>Full Stack Developer</p>
+          <div class="inst-stats">
+            <span><i class="fas fa-star"></i> 4.9</span>
+            <span><i class="fas fa-users"></i> 245K</span>
+            <span><i class="fas fa-book"></i> 18 courses</span>
+          </div>
+          <a href="#" class="btn-follow">Follow</a>
+        </div>
+      </div>
+      <div class="instructor-card">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80" alt="Instructor"/>
+        <div class="instructor-info">
+          <h4>Priya Nair</h4>
+          <p>UI/UX Designer</p>
+          <div class="inst-stats">
+            <span><i class="fas fa-star"></i> 4.8</span>
+            <span><i class="fas fa-users"></i> 98K</span>
+            <span><i class="fas fa-book"></i> 12 courses</span>
+          </div>
+          <a href="#" class="btn-follow">Follow</a>
+        </div>
+      </div>
+      <div class="instructor-card">
+        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&q=80" alt="Instructor"/>
+        <div class="instructor-info">
+          <h4>Rahul Mehta</h4>
+          <p>Data Scientist</p>
+          <div class="inst-stats">
+            <span><i class="fas fa-star"></i> 4.9</span>
+            <span><i class="fas fa-users"></i> 310K</span>
+            <span><i class="fas fa-book"></i> 22 courses</span>
+          </div>
+          <a href="#" class="btn-follow">Follow</a>
+        </div>
+      </div>
+      <div class="instructor-card">
+        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&q=80" alt="Instructor"/>
+        <div class="instructor-info">
+          <h4>Sneha Kapoor</h4>
+          <p>Digital Marketer</p>
+          <div class="inst-stats">
+            <span><i class="fas fa-star"></i> 4.7</span>
+            <span><i class="fas fa-users"></i> 182K</span>
+            <span><i class="fas fa-book"></i> 9 courses</span>
+          </div>
+          <a href="#" class="btn-follow">Follow</a>
         </div>
       </div>
     </div>
   </section>
 
-
-  <!-- ═══════════════════════════════════════
-       FEATURES
-  ═══════════════════════════════════════ -->
-  <section class="features" id="features">
-    <div class="features-header">
-      <span class="section-tag">Why GlowCare</span>
-      <h2 class="section-title">Skincare that <em>actually works</em></h2>
-      <p class="section-sub">
-        Every formula is rooted in clinical research, free from harmful chemicals,
-        and designed to work in harmony with your skin's natural rhythm.
-      </p>
-    </div>
-    <div class="features-grid">
-      <div class="feature-card">
-        <div class="feature-icon">🌿</div>
-        <h3>Clean Formulas</h3>
-        <p>No parabens, sulfates, or synthetic fragrances. Just pure, plant-powered ingredients that love your skin back.</p>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">🔬</div>
-        <h3>Science-Backed</h3>
-        <p>Every product is developed with dermatologists and tested through rigorous clinical trials for real, visible results.</p>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">✨</div>
-        <h3>Visible Results</h3>
-        <p>94% of users reported brighter, smoother skin within 28 days. Your glow isn't just possible — it's guaranteed.</p>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">♻️</div>
-        <h3>Eco-Conscious</h3>
-        <p>Sustainable packaging, cruelty-free testing, and carbon-neutral shipping — beauty that doesn't cost the earth.</p>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">💧</div>
-        <h3>Deep Hydration</h3>
-        <p>Multi-layer moisture technology seals in hydration for up to 72 hours — leaving skin plump and dewy all day.</p>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">🎁</div>
-        <h3>Personalised Kits</h3>
-        <p>Take our 2-minute skin quiz and receive a routine tailored exactly to your skin type, goals, and lifestyle.</p>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ═══════════════════════════════════════
-       PRODUCTS
-  ═══════════════════════════════════════ -->
-  <section class="products" id="products">
-    <div class="products-top">
-      <div>
-        <span class="section-tag">Our Collection</span>
-        <h2 class="section-title">Best<em>sellers</em></h2>
-      </div>
-      <a href="#" class="btn-outline">View All →</a>
-    </div>
-
-    <div class="products-grid">
-
-      <!-- Product 1 -->
-      <div class="product-card">
-        <div class="product-img-wrap">
-          <img
-            src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=500&auto=format&fit=crop&q=80"
-            alt="Rose Glow Serum"
-          />
-          <span class="product-badge">Best Seller</span>
-          <button class="product-wish">🤍</button>
-        </div>
-        <div class="product-info">
-          <p class="product-category">Serum</p>
-          <p class="product-name">Rose Glow Serum</p>
-          <div class="product-footer">
-            <p class="product-price">₹1,299 <span>₹1,799</span></p>
-            <button class="product-add">+</button>
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials">
+    <div class="container">
+      <h2 class="section-title white-title">💬 What Our <span>Learners Say</span></h2>
+      <div class="testimonials-grid">
+        <div class="testi-card">
+          <div class="testi-top">
+            <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=100&q=80" alt="User"/>
+            <div>
+              <strong>Karan Malhotra</strong>
+              <p>Software Engineer at Google</p>
+              <span class="testi-stars">★★★★★</span>
+            </div>
           </div>
+          <p class="testi-text">"SkillKart completely transformed my career! The React course was incredibly detailed and practical. Got placed at Google within 3 months of completing it."</p>
         </div>
-      </div>
-
-      <!-- Product 2 -->
-      <div class="product-card">
-        <div class="product-img-wrap">
-          <img
-            src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?w=500&auto=format&fit=crop&q=80"
-            alt="Petal Soft Moisturiser"
-          />
-          <span class="product-badge">New</span>
-          <button class="product-wish">🤍</button>
-        </div>
-        <div class="product-info">
-          <p class="product-category">Moisturiser</p>
-          <p class="product-name">Petal Soft Cream</p>
-          <div class="product-footer">
-            <p class="product-price">₹999 <span>₹1,399</span></p>
-            <button class="product-add">+</button>
+        <div class="testi-card">
+          <div class="testi-top">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&q=80" alt="User"/>
+            <div>
+              <strong>Divya Reddy</strong>
+              <p>UX Designer at Flipkart</p>
+              <span class="testi-stars">★★★★★</span>
+            </div>
           </div>
+          <p class="testi-text">"The Figma Masterclass on SkillKart is hands down the best design course I've taken. Clear, structured, and full of real projects I could show to employers."</p>
         </div>
-      </div>
-
-      <!-- Product 3 -->
-      <div class="product-card">
-        <div class="product-img-wrap">
-          <img
-            src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=500&auto=format&fit=crop&q=80"
-            alt="Vitamin C Brightening Toner"
-          />
-          <span class="product-badge">Top Rated</span>
-          <button class="product-wish">🤍</button>
-        </div>
-        <div class="product-info">
-          <p class="product-category">Toner</p>
-          <p class="product-name">Vitamin C Toner</p>
-          <div class="product-footer">
-            <p class="product-price">₹849 <span>₹1,100</span></p>
-            <button class="product-add">+</button>
+        <div class="testi-card">
+          <div class="testi-top">
+            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&q=80" alt="User"/>
+            <div>
+              <strong>Aarav Patel</strong>
+              <p>Data Analyst at Amazon</p>
+              <span class="testi-stars">★★★★★</span>
+            </div>
           </div>
-        </div>
-      </div>
-
-      <!-- Product 4 -->
-      <div class="product-card">
-        <div class="product-img-wrap">
-          <img
-            src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=500&auto=format&fit=crop&q=80"
-            alt="SPF 50 Sunscreen"
-          />
-          <button class="product-wish">🤍</button>
-        </div>
-        <div class="product-info">
-          <p class="product-category">Sun Care</p>
-          <p class="product-name">Dewy Shield SPF 50</p>
-          <div class="product-footer">
-            <p class="product-price">₹749 <span>₹999</span></p>
-            <button class="product-add">+</button>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-
-  <!-- ═══════════════════════════════════════
-       ROUTINE
-  ═══════════════════════════════════════ -->
-  <section class="routine" id="routine">
-    <div class="routine-text">
-      <span class="section-tag">Daily Ritual</span>
-      <h2 class="section-title">Your<br><em>Morning Glow</em><br>Routine</h2>
-      <p class="section-sub">
-        A simple, 4-step ritual that takes under 5 minutes and transforms your skin over time.
-      </p>
-      <div class="routine-steps">
-        <div class="step">
-          <div class="step-num">1</div>
-          <div class="step-content">
-            <h4>Gentle Cleanse</h4>
-            <p>Start with our Milk Foam Cleanser to melt away overnight oils without stripping your skin's barrier.</p>
-          </div>
-        </div>
-        <div class="step">
-          <div class="step-num">2</div>
-          <div class="step-content">
-            <h4>Tone & Balance</h4>
-            <p>Vitamin C Toner restores pH and preps skin to absorb the next steps more deeply.</p>
-          </div>
-        </div>
-        <div class="step">
-          <div class="step-num">3</div>
-          <div class="step-content">
-            <h4>Serum Treatment</h4>
-            <p>Pat in your Rose Glow Serum for targeted brightening, plumping, and barrier repair.</p>
-          </div>
-        </div>
-        <div class="step">
-          <div class="step-num">4</div>
-          <div class="step-content">
-            <h4>Moisturise & Protect</h4>
-            <p>Lock it all in with Petal Soft Cream + Dewy Shield SPF 50 for all-day radiance.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="routine-img-stack">
-      <img
-        class="routine-img-1"
-        src="https://images.unsplash.com/photo-1629198688000-71f23e745b6e?w=600&auto=format&fit=crop&q=80"
-        alt="Skincare morning routine"
-      />
-      <img
-        class="routine-img-2"
-        src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=400&auto=format&fit=crop&q=80"
-        alt="Skincare close up"
-      />
-      <div class="routine-img-tag">
-        <span>🌅</span> Morning Ritual · 5 mins
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ═══════════════════════════════════════
-       TESTIMONIALS
-  ═══════════════════════════════════════ -->
-  <section class="testimonials" id="testimonials">
-    <span class="section-tag">Real Results</span>
-    <h2 class="section-title">Loved by <em>thousands</em></h2>
-    <p class="section-sub">
-      Don't take our word for it — here's what the GlowCare community is saying.
-    </p>
-
-    <div class="testi-grid">
-      <div class="testi-card">
-        <div class="testi-stars">★★★★★</div>
-        <blockquote>"My skin has never felt this soft and hydrated. The Rose Glow Serum is genuinely life-changing — I wear less makeup now!"</blockquote>
-        <div class="testi-author">
-          <img
-            class="testi-avatar"
-            src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80&auto=format&fit=crop&q=80"
-            alt="Priya S."
-          />
-          <div>
-            <div class="testi-name">Priya Sharma</div>
-            <div class="testi-handle">@priyaglows · Chennai</div>
-          </div>
-        </div>
-      </div>
-
-      <div class="testi-card">
-        <div class="testi-stars">★★★★★</div>
-        <blockquote>"Switched from a 10-step routine to GlowCare's 4-step kit. My skin is clearer and I actually stick to it every morning now."</blockquote>
-        <div class="testi-author">
-          <img
-            class="testi-avatar"
-            src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=80&auto=format&fit=crop&q=80"
-            alt="Ananya K."
-          />
-          <div>
-            <div class="testi-name">Ananya Kumar</div>
-            <div class="testi-handle">@ananyabeauty · Bangalore</div>
-          </div>
-        </div>
-      </div>
-
-      <div class="testi-card">
-        <div class="testi-stars">★★★★★</div>
-        <blockquote>"The SPF is incredible — no white cast, no heaviness. Finally found a sunscreen I look forward to putting on every day."</blockquote>
-        <div class="testi-author">
-          <img
-            class="testi-avatar"
-            src="https://images.unsplash.com/photo-1488716820095-cbe80883c496?w=80&auto=format&fit=crop&q=80"
-            alt="Meera R."
-          />
-          <div>
-            <div class="testi-name">Meera Reddy</div>
-            <div class="testi-handle">@meeraskincare · Mumbai</div>
-          </div>
+          <p class="testi-text">"I was a complete beginner in Python. After the Data Science bootcamp on SkillKart, I cracked my Amazon interview. Truly life-changing at ₹599!"</p>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- ===== APP DOWNLOAD ===== -->
+  <section class="app-section container">
+    <div class="app-text">
+      <h2>Learn Anywhere, Anytime<br/>with the <span>SkillKart App</span></h2>
+      <p>Download our app and access your courses offline on iOS and Android</p>
+      <ul class="app-features">
+        <li><i class="fas fa-check-circle"></i> Learn offline without internet</li>
+        <li><i class="fas fa-check-circle"></i> Track your progress & streaks</li>
+        <li><i class="fas fa-check-circle"></i> Get push notifications for new deals</li>
+        <li><i class="fas fa-check-circle"></i> Certificate sharing on LinkedIn</li>
+      </ul>
+      <div class="app-btns">
+        <a href="#" class="app-btn"><i class="fab fa-apple"></i><div><small>Download on</small><strong>App Store</strong></div></a>
+        <a href="#" class="app-btn"><i class="fab fa-google-play"></i><div><small>Get it on</small><strong>Google Play</strong></div></a>
+      </div>
+    </div>
+    <div class="app-img">
+      <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=500&q=80" alt="SkillKart App"/>
+    </div>
+  </section>
 
-  <!-- ═══════════════════════════════════════
-       NEWSLETTER
-  ═══════════════════════════════════════ -->
+  <!-- ===== NEWSLETTER ===== -->
   <section class="newsletter">
-    <h2>Get 15% Off Your<br><em>First Order</em></h2>
-    <p>Join 50,000+ glow-getters. Exclusive offers, skincare tips, and early access to launches.</p>
-    <div class="newsletter-form">
-      <input type="email" placeholder="Enter your email address…" />
-      <button type="button">Subscribe ✦</button>
+    <div class="container newsletter-inner">
+      <div class="newsletter-text">
+        <h3>📧 Get Exclusive Deals in Your Inbox</h3>
+        <p>Subscribe and get ₹200 OFF on your first course purchase</p>
+      </div>
+      <div class="newsletter-form">
+        <input type="email" placeholder="Enter your email address"/>
+        <button>Subscribe Now</button>
+      </div>
     </div>
   </section>
 
-
-  <!-- ═══════════════════════════════════════
-       FOOTER
-  ═══════════════════════════════════════ -->
-  <footer>
-    <div class="footer-grid">
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
       <div class="footer-brand">
-        <a href="#" class="logo">Glow<span>Care</span></a>
-        <p>
-          Science-backed skincare rooted in clean beauty. Crafted for every skin,
-          every story, every glow.
-        </p>
-        <div class="social-links" style="margin-top:20px;">
-          <a href="#">𝕏</a>
-          <a href="#">📸</a>
-          <a href="#">▶</a>
-          <a href="#">in</a>
+        <div class="footer-logo">🛒 Skill<span>Kart</span></div>
+        <p>India's #1 online skill learning platform. Learn from the best, build the future.</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
         </div>
-      </div>
-      <div class="footer-col">
-        <h4>Shop</h4>
-        <ul>
-          <li><a href="#">Serums</a></li>
-          <li><a href="#">Moisturisers</a></li>
-          <li><a href="#">Toners</a></li>
-          <li><a href="#">Sun Care</a></li>
-          <li><a href="#">Gift Sets</a></li>
-        </ul>
       </div>
       <div class="footer-col">
         <h4>Company</h4>
         <ul>
           <li><a href="#">About Us</a></li>
-          <li><a href="#">Ingredients</a></li>
-          <li><a href="#">Sustainability</a></li>
-          <li><a href="#">Press</a></li>
           <li><a href="#">Careers</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Affiliates</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Help</h4>
+        <h4>Support</h4>
         <ul>
-          <li><a href="#">Skin Quiz</a></li>
-          <li><a href="#">Track Order</a></li>
-          <li><a href="#">Returns</a></li>
-          <li><a href="#">FAQs</a></li>
-          <li><a href="#">Contact</a></li>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Refund Policy</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Use</a></li>
         </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Top Categories</h4>
+        <ul>
+          <li><a href="#">Web Development</a></li>
+          <li><a href="#">Data Science</a></li>
+          <li><a href="#">UI/UX Design</a></li>
+          <li><a href="#">Digital Marketing</a></li>
+          <li><a href="#">Cybersecurity</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-contact">
+          <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+          <li><i class="fas fa-envelope"></i> support@skillkart.in</li>
+          <li><i class="fas fa-map-marker-alt"></i> Bengaluru, India</li>
+        </ul>
+        <div class="footer-payments">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Mastercard-logo.svg/200px-Mastercard-logo.svg.png" alt="Mastercard" height="24"/>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Visa_Inc._logo.svg/200px-Visa_Inc._logo.svg.png" alt="Visa" height="20"/>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/UPI-Logo-vector.svg/200px-UPI-Logo-vector.svg.png" alt="UPI" height="22"/>
+        </div>
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2025 GlowCare. All rights reserved.</p>
-      <p>Privacy Policy &nbsp;·&nbsp; Terms of Service</p>
+      <p>© 2025 SkillKart India Pvt. Ltd. All rights reserved. | Made with ❤️ in India</p>
     </div>
   </footer>
 
+  <!-- ===== BACK TO TOP ===== -->
+  <a href="#" class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></a>
+
+  <script>
+    // Countdown Timer
+    let total = 8 * 3600 + 34 * 60 + 21;
+    setInterval(() => {
+      total--;
+      if (total < 0) total = 0;
+      document.getElementById('hours').textContent = String(Math.floor(total / 3600)).padStart(2, '0');
+      document.getElementById('mins').textContent = String(Math.floor((total % 3600) / 60)).padStart(2, '0');
+      document.getElementById('secs').textContent = String(total % 60).padStart(2, '0');
+    }, 1000);
+
+    // Filter tabs
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', function() {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        this.classList.add('active');
+      });
+    });
+
+    // Wishlist toggle
+    document.querySelectorAll('.wishlist-btn').forEach(btn => {
+      btn.addEventListener('click', function() {
+        const icon = this.querySelector('i');
+        icon.classList.toggle('far');
+        icon.classList.toggle('fas');
+        this.style.color = icon.classList.contains('fas') ? '#e53e3e' : '#333';
+      });
+    });
+
+    // Back to top
+    window.addEventListener('scroll', () => {
+      const btn = document.getElementById('backToTop');
+      btn.style.opacity = window.scrollY > 300 ? '1' : '0';
+    });
+  </script>
 </body>
 </html>
