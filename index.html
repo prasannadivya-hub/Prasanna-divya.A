@@ -3,400 +3,178 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>SkillKart – Learn. Grow. Thrive.</title>
+  <title>GoVista – Plan. Explore. Discover.</title>
   <link rel="stylesheet" href="style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;600&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
 </head>
 <body>
 
-  <!-- ===== TOP ANNOUNCEMENT BAR ===== -->
-  <div class="announce-bar">
-    🎉 New Year Sale — Up to <strong>80% OFF</strong> on all courses! Use code: <span>SKILL80</span>
-    <button class="close-bar" onclick="this.parentElement.style.display='none'">✕</button>
-  </div>
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="nav-logo">
+      <span class="logo-icon"><i class="fa-solid fa-earth-americas"></i></span>
+      <span class="logo-text">Go<span class="logo-accent">Vista</span></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#destinations">Destinations</a></li>
+      <li><a href="#trips">Trips</a></li>
+      <li><a href="#planner">Planner</a></li>
+      <li><a href="#offers">Offers</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="#" class="btn-outline">Sign In</a>
+      <a href="#" class="btn-primary">Book Now</a>
+    </div>
+  </nav>
 
-  <!-- ===== HEADER / NAVBAR ===== -->
-  <header class="header">
-    <div class="header-top">
-      <div class="logo">
-        <span class="logo-icon">🛒</span>
-        <span class="logo-text">Skill<span class="logo-accent">Kart</span></span>
-      </div>
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1600&auto=format&fit=crop" alt="Mountains Hero" class="hero-img"/>
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow"><i class="fa-solid fa-star"></i> Trusted by 2M+ explorers worldwide</p>
+      <h1 class="hero-title">Your Dream Trip<br/><em>Starts Here</em></h1>
+      <p class="hero-sub">From sun-drenched beaches to misty mountain peaks — GoVista plans every detail, so you just show up and shine.</p>
 
+      <!-- SEARCH BAR -->
       <div class="search-bar">
-        <select class="search-category">
-          <option>All Categories</option>
-          <option>Web Dev</option>
-          <option>Design</option>
-          <option>Data Science</option>
-          <option>Marketing</option>
-        </select>
-        <input type="text" placeholder="Search for courses, skills, instructors..." />
-        <button class="search-btn"><i class="fas fa-search"></i></button>
-      </div>
-
-      <div class="header-actions">
-        <a href="#" class="action-link"><i class="fas fa-heart"></i><span>Wishlist</span></a>
-        <a href="#" class="action-link cart-link">
-          <i class="fas fa-shopping-cart"></i><span>Cart</span>
-          <span class="cart-badge">3</span>
-        </a>
-        <a href="#" class="btn-login">Login</a>
-        <a href="#" class="btn-signup">Sign Up</a>
-      </div>
-    </div>
-
-    <nav class="nav-bar">
-      <ul class="nav-links">
-        <li><a href="#"><i class="fas fa-th"></i> All Courses</a></li>
-        <li><a href="#">Web Development</a></li>
-        <li><a href="#">Data Science</a></li>
-        <li><a href="#">UI/UX Design</a></li>
-        <li><a href="#">Digital Marketing</a></li>
-        <li><a href="#">Cybersecurity</a></li>
-        <li><a href="#">AI & Machine Learning</a></li>
-        <li class="nav-highlight"><a href="#">🔥 Free Courses</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <!-- ===== HERO BANNER ===== -->
-  <section class="hero">
-    <div class="hero-slides">
-      <!-- Slide 1 -->
-      <div class="hero-slide active" style="background-image: linear-gradient(90deg, rgba(15,23,42,0.85) 50%, transparent 100%), url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1400&q=80'); background-size: cover; background-position: center;">
-        <div class="hero-content">
-          <span class="hero-tag">🚀 Most Popular</span>
-          <h1>Master Web Development<br/>From Zero to Hero</h1>
-          <p>Join 2M+ learners building real-world projects with HTML, CSS, JavaScript, React & Node.js</p>
-          <div class="hero-meta">
-            <span><i class="fas fa-star"></i> 4.9 Rating</span>
-            <span><i class="fas fa-users"></i> 2,45,000 Students</span>
-            <span><i class="fas fa-clock"></i> 120 Hours</span>
-          </div>
-          <div class="hero-price">
-            <span class="price-now">₹599</span>
-            <span class="price-old">₹3,999</span>
-            <span class="price-off">85% OFF</span>
-          </div>
-          <div class="hero-btns">
-            <a href="#" class="btn-primary">Enroll Now</a>
-            <a href="#" class="btn-ghost">Preview Course</a>
+        <div class="search-field">
+          <i class="fa-solid fa-location-dot"></i>
+          <div>
+            <label>Where to?</label>
+            <input type="text" placeholder="City, country, or landmark"/>
           </div>
         </div>
+        <div class="search-divider"></div>
+        <div class="search-field">
+          <i class="fa-regular fa-calendar"></i>
+          <div>
+            <label>Check In</label>
+            <input type="text" placeholder="Add date"/>
+          </div>
+        </div>
+        <div class="search-divider"></div>
+        <div class="search-field">
+          <i class="fa-regular fa-calendar-check"></i>
+          <div>
+            <label>Check Out</label>
+            <input type="text" placeholder="Add date"/>
+          </div>
+        </div>
+        <div class="search-divider"></div>
+        <div class="search-field">
+          <i class="fa-solid fa-users"></i>
+          <div>
+            <label>Guests</label>
+            <input type="text" placeholder="2 adults"/>
+          </div>
+        </div>
+        <button class="search-btn"><i class="fa-solid fa-magnifying-glass"></i> Search</button>
+      </div>
+
+      <div class="hero-tags">
+        <span class="tag"><i class="fa-solid fa-umbrella-beach"></i> Beaches</span>
+        <span class="tag"><i class="fa-solid fa-mountain-sun"></i> Mountains</span>
+        <span class="tag"><i class="fa-solid fa-city"></i> City Breaks</span>
+        <span class="tag"><i class="fa-solid fa-compass"></i> Adventures</span>
+        <span class="tag"><i class="fa-solid fa-heart"></i> Honeymoon</span>
       </div>
     </div>
 
-    <!-- Slide Indicators -->
-    <div class="hero-dots">
-      <span class="dot active"></span>
-      <span class="dot"></span>
-      <span class="dot"></span>
+    <!-- STAT FLOATS -->
+    <div class="hero-float float-1">
+      <i class="fa-solid fa-suitcase-rolling"></i>
+      <div>
+        <strong>48,200+</strong>
+        <span>Trips Booked</span>
+      </div>
+    </div>
+    <div class="hero-float float-2">
+      <i class="fa-solid fa-star" style="color:#FFD700"></i>
+      <div>
+        <strong>4.9 / 5</strong>
+        <span>Avg. Rating</span>
+      </div>
     </div>
   </section>
 
-  <!-- ===== STATS STRIP ===== -->
-  <div class="stats-strip">
-    <div class="stat"><span class="stat-num">10M+</span><span class="stat-label">Learners</span></div>
-    <div class="stat-divider"></div>
-    <div class="stat"><span class="stat-num">5,000+</span><span class="stat-label">Courses</span></div>
-    <div class="stat-divider"></div>
-    <div class="stat"><span class="stat-num">500+</span><span class="stat-label">Expert Instructors</span></div>
-    <div class="stat-divider"></div>
-    <div class="stat"><span class="stat-num">₹299</span><span class="stat-label">Avg. Course Price</span></div>
-    <div class="stat-divider"></div>
-    <div class="stat"><span class="stat-num">4.8★</span><span class="stat-label">Avg. Rating</span></div>
+  <!-- MARQUEE -->
+  <div class="marquee-bar">
+    <div class="marquee-track">
+      <span>🌴 Bali</span><span>🗼 Paris</span><span>🏔️ Switzerland</span><span>🌊 Maldives</span><span>🏛️ Rome</span><span>🎎 Tokyo</span><span>🦁 Kenya Safari</span><span>🌅 Santorini</span><span>🗽 New York</span><span>🐘 Sri Lanka</span>
+      <span>🌴 Bali</span><span>🗼 Paris</span><span>🏔️ Switzerland</span><span>🌊 Maldives</span><span>🏛️ Rome</span><span>🎎 Tokyo</span><span>🦁 Kenya Safari</span><span>🌅 Santorini</span><span>🗽 New York</span><span>🐘 Sri Lanka</span>
+    </div>
   </div>
 
-  <!-- ===== CATEGORY PILLS ===== -->
-  <section class="category-section container">
-    <h2 class="section-title">Browse <span>Top Categories</span></h2>
-    <div class="category-grid">
-      <a href="#" class="cat-card">
-        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=300&q=80" alt="Web Dev"/>
-        <div class="cat-overlay"><i class="fas fa-code"></i><span>Web Development</span><em>1,200+ Courses</em></div>
-      </a>
-      <a href="#" class="cat-card">
-        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=300&q=80" alt="Data Science"/>
-        <div class="cat-overlay"><i class="fas fa-chart-bar"></i><span>Data Science</span><em>850+ Courses</em></div>
-      </a>
-      <a href="#" class="cat-card">
-        <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=300&q=80" alt="UI UX Design"/>
-        <div class="cat-overlay"><i class="fas fa-paint-brush"></i><span>UI/UX Design</span><em>620+ Courses</em></div>
-      </a>
-      <a href="#" class="cat-card">
-        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=300&q=80" alt="Digital Marketing"/>
-        <div class="cat-overlay"><i class="fas fa-bullhorn"></i><span>Digital Marketing</span><em>430+ Courses</em></div>
-      </a>
-      <a href="#" class="cat-card">
-        <img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=300&q=80" alt="Cybersecurity"/>
-        <div class="cat-overlay"><i class="fas fa-shield-alt"></i><span>Cybersecurity</span><em>310+ Courses</em></div>
-      </a>
-      <a href="#" class="cat-card">
-        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=300&q=80" alt="AI ML"/>
-        <div class="cat-overlay"><i class="fas fa-brain"></i><span>AI & ML</span><em>540+ Courses</em></div>
-      </a>
-    </div>
-  </section>
-
-  <!-- ===== FLASH DEAL BANNER ===== -->
-  <section class="flash-deal container">
-    <div class="flash-left">
-      <div class="flash-badge">⚡ Flash Deal</div>
-      <h2>Today's Top Deal</h2>
-      <p>Complete Python Bootcamp — From Beginner to Expert</p>
-      <div class="flash-meta">
-        <span><i class="fas fa-star"></i> 4.8 (32,000 reviews)</span>
-        <span><i class="fas fa-users"></i> 1,80,000 students</span>
-      </div>
-      <div class="flash-price">
-        <strong>₹499</strong> <del>₹3,499</del> <span>86% OFF</span>
-      </div>
-      <div class="flash-timer">
-        <div class="timer-box"><span id="hours">08</span><label>Hrs</label></div>
-        <div class="timer-sep">:</div>
-        <div class="timer-box"><span id="mins">34</span><label>Min</label></div>
-        <div class="timer-sep">:</div>
-        <div class="timer-box"><span id="secs">21</span><label>Sec</label></div>
-      </div>
-      <a href="#" class="btn-primary">Grab This Deal</a>
-    </div>
-    <div class="flash-right">
-      <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&q=80" alt="Python Course"/>
-      <div class="flash-img-badge">Best Seller</div>
-    </div>
-  </section>
-
-  <!-- ===== TRENDING COURSES ===== -->
-  <section class="courses-section container">
+  <!-- DESTINATIONS -->
+  <section class="section" id="destinations">
     <div class="section-header">
-      <h2 class="section-title">🔥 Trending <span>Courses</span></h2>
-      <a href="#" class="view-all">View All <i class="fas fa-arrow-right"></i></a>
+      <p class="eyebrow">Hot Right Now</p>
+      <h2>Trending Destinations</h2>
+      <p class="section-sub">Handpicked places loved by our community this season</p>
     </div>
 
-    <div class="filter-tabs">
-      <button class="filter-btn active">All</button>
-      <button class="filter-btn">Web Dev</button>
-      <button class="filter-btn">Design</button>
-      <button class="filter-btn">Data Science</button>
-      <button class="filter-btn">Marketing</button>
-    </div>
+    <div class="dest-grid">
 
-    <div class="courses-grid">
-
-      <!-- Card 1 -->
-      <div class="course-card">
-        <div class="card-img-wrap">
-          <img src="https://images.unsplash.com/photo-1593720213428-28a5b9e94613?w=400&q=80" alt="React Course"/>
-          <span class="card-badge bestseller">Best Seller</span>
-          <button class="wishlist-btn"><i class="far fa-heart"></i></button>
-          <div class="card-hover-overlay">
-            <a href="#" class="btn-enroll">Enroll Now</a>
-            <a href="#" class="btn-preview">Preview</a>
-          </div>
-        </div>
-        <div class="card-body">
-          <span class="card-category">Web Development</span>
-          <h3 class="card-title">The Complete React Developer Course 2025</h3>
-          <p class="card-instructor"><i class="fas fa-user-tie"></i> Arjun Sharma</p>
-          <div class="card-rating">
-            <span class="rating-num">4.9</span>
-            <span class="stars">★★★★★</span>
-            <span class="reviews">(18,402)</span>
-          </div>
-          <div class="card-meta">
-            <span><i class="fas fa-clock"></i> 42 hrs</span>
-            <span><i class="fas fa-signal"></i> All Levels</span>
-            <span><i class="fas fa-certificate"></i> Certificate</span>
-          </div>
-          <div class="card-footer">
-            <div class="price-wrap">
-              <span class="price">₹499</span>
-              <span class="price-strike">₹3,499</span>
-              <span class="discount">85% off</span>
-            </div>
-            <button class="btn-cart"><i class="fas fa-cart-plus"></i></button>
+      <div class="dest-card dest-large">
+        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=900&auto=format&fit=crop" alt="Bali"/>
+        <div class="dest-overlay">
+          <div class="dest-badge">🔥 Trending</div>
+          <div class="dest-info">
+            <h3>Bali, Indonesia</h3>
+            <p><i class="fa-solid fa-star"></i> 4.9 · 12,400 trips</p>
+            <span class="dest-price">From ₹54,999</span>
           </div>
         </div>
       </div>
 
-      <!-- Card 2 -->
-      <div class="course-card">
-        <div class="card-img-wrap">
-          <img src="https://images.unsplash.com/photo-1587440871875-191322ee64b0?w=400&q=80" alt="UI UX Design"/>
-          <span class="card-badge new">New</span>
-          <button class="wishlist-btn"><i class="far fa-heart"></i></button>
-          <div class="card-hover-overlay">
-            <a href="#" class="btn-enroll">Enroll Now</a>
-            <a href="#" class="btn-preview">Preview</a>
-          </div>
-        </div>
-        <div class="card-body">
-          <span class="card-category">UI/UX Design</span>
-          <h3 class="card-title">UI/UX Design Masterclass with Figma 2025</h3>
-          <p class="card-instructor"><i class="fas fa-user-tie"></i> Priya Nair</p>
-          <div class="card-rating">
-            <span class="rating-num">4.8</span>
-            <span class="stars">★★★★★</span>
-            <span class="reviews">(9,810)</span>
-          </div>
-          <div class="card-meta">
-            <span><i class="fas fa-clock"></i> 36 hrs</span>
-            <span><i class="fas fa-signal"></i> Beginner</span>
-            <span><i class="fas fa-certificate"></i> Certificate</span>
-          </div>
-          <div class="card-footer">
-            <div class="price-wrap">
-              <span class="price">₹399</span>
-              <span class="price-strike">₹2,999</span>
-              <span class="discount">87% off</span>
-            </div>
-            <button class="btn-cart"><i class="fas fa-cart-plus"></i></button>
+      <div class="dest-card">
+        <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=600&auto=format&fit=crop" alt="Paris"/>
+        <div class="dest-overlay">
+          <div class="dest-badge badge-blue">❤️ Romantic</div>
+          <div class="dest-info">
+            <h3>Paris, France</h3>
+            <p><i class="fa-solid fa-star"></i> 4.8 · 9,100 trips</p>
+            <span class="dest-price">From ₹79,999</span>
           </div>
         </div>
       </div>
 
-      <!-- Card 3 -->
-      <div class="course-card">
-        <div class="card-img-wrap">
-          <img src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=400&q=80" alt="Data Science"/>
-          <span class="card-badge hot">Hot 🔥</span>
-          <button class="wishlist-btn"><i class="far fa-heart"></i></button>
-          <div class="card-hover-overlay">
-            <a href="#" class="btn-enroll">Enroll Now</a>
-            <a href="#" class="btn-preview">Preview</a>
-          </div>
-        </div>
-        <div class="card-body">
-          <span class="card-category">Data Science</span>
-          <h3 class="card-title">Data Science & ML Bootcamp with Python</h3>
-          <p class="card-instructor"><i class="fas fa-user-tie"></i> Rahul Mehta</p>
-          <div class="card-rating">
-            <span class="rating-num">4.9</span>
-            <span class="stars">★★★★★</span>
-            <span class="reviews">(24,100)</span>
-          </div>
-          <div class="card-meta">
-            <span><i class="fas fa-clock"></i> 60 hrs</span>
-            <span><i class="fas fa-signal"></i> Intermediate</span>
-            <span><i class="fas fa-certificate"></i> Certificate</span>
-          </div>
-          <div class="card-footer">
-            <div class="price-wrap">
-              <span class="price">₹599</span>
-              <span class="price-strike">₹4,999</span>
-              <span class="discount">88% off</span>
-            </div>
-            <button class="btn-cart"><i class="fas fa-cart-plus"></i></button>
+      <div class="dest-card">
+        <img src="https://images.unsplash.com/photo-1534430480872-3498386e7856?w=600&auto=format&fit=crop" alt="Maldives"/>
+        <div class="dest-overlay">
+          <div class="dest-badge badge-green">🌊 Beach</div>
+          <div class="dest-info">
+            <h3>Maldives</h3>
+            <p><i class="fa-solid fa-star"></i> 5.0 · 7,800 trips</p>
+            <span class="dest-price">From ₹1,09,999</span>
           </div>
         </div>
       </div>
 
-      <!-- Card 4 -->
-      <div class="course-card">
-        <div class="card-img-wrap">
-          <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=400&q=80" alt="Digital Marketing"/>
-          <span class="card-badge bestseller">Best Seller</span>
-          <button class="wishlist-btn"><i class="far fa-heart"></i></button>
-          <div class="card-hover-overlay">
-            <a href="#" class="btn-enroll">Enroll Now</a>
-            <a href="#" class="btn-preview">Preview</a>
-          </div>
-        </div>
-        <div class="card-body">
-          <span class="card-category">Digital Marketing</span>
-          <h3 class="card-title">Complete Digital Marketing Masterclass 2025</h3>
-          <p class="card-instructor"><i class="fas fa-user-tie"></i> Sneha Kapoor</p>
-          <div class="card-rating">
-            <span class="rating-num">4.7</span>
-            <span class="stars">★★★★☆</span>
-            <span class="reviews">(15,300)</span>
-          </div>
-          <div class="card-meta">
-            <span><i class="fas fa-clock"></i> 28 hrs</span>
-            <span><i class="fas fa-signal"></i> All Levels</span>
-            <span><i class="fas fa-certificate"></i> Certificate</span>
-          </div>
-          <div class="card-footer">
-            <div class="price-wrap">
-              <span class="price">₹449</span>
-              <span class="price-strike">₹2,499</span>
-              <span class="discount">82% off</span>
-            </div>
-            <button class="btn-cart"><i class="fas fa-cart-plus"></i></button>
+      <div class="dest-card">
+        <img src="https://images.unsplash.com/photo-1542051841857-5f90071e7989?w=600&auto=format&fit=crop" alt="Tokyo"/>
+        <div class="dest-overlay">
+          <div class="dest-badge badge-purple">🎎 Culture</div>
+          <div class="dest-info">
+            <h3>Tokyo, Japan</h3>
+            <p><i class="fa-solid fa-star"></i> 4.9 · 8,200 trips</p>
+            <span class="dest-price">From ₹89,999</span>
           </div>
         </div>
       </div>
 
-      <!-- Card 5 -->
-      <div class="course-card">
-        <div class="card-img-wrap">
-          <img src="https://images.unsplash.com/photo-1530819568329-97653eafbbfa?w=400&q=80" alt="Cybersecurity"/>
-          <span class="card-badge new">New</span>
-          <button class="wishlist-btn"><i class="far fa-heart"></i></button>
-          <div class="card-hover-overlay">
-            <a href="#" class="btn-enroll">Enroll Now</a>
-            <a href="#" class="btn-preview">Preview</a>
-          </div>
-        </div>
-        <div class="card-body">
-          <span class="card-category">Cybersecurity</span>
-          <h3 class="card-title">Ethical Hacking & Cybersecurity Bootcamp</h3>
-          <p class="card-instructor"><i class="fas fa-user-tie"></i> Vikram Singh</p>
-          <div class="card-rating">
-            <span class="rating-num">4.8</span>
-            <span class="stars">★★★★★</span>
-            <span class="reviews">(7,650)</span>
-          </div>
-          <div class="card-meta">
-            <span><i class="fas fa-clock"></i> 50 hrs</span>
-            <span><i class="fas fa-signal"></i> Advanced</span>
-            <span><i class="fas fa-certificate"></i> Certificate</span>
-          </div>
-          <div class="card-footer">
-            <div class="price-wrap">
-              <span class="price">₹699</span>
-              <span class="price-strike">₹5,499</span>
-              <span class="discount">87% off</span>
-            </div>
-            <button class="btn-cart"><i class="fas fa-cart-plus"></i></button>
-          </div>
-        </div>
-      </div>
-
-      <!-- Card 6 -->
-      <div class="course-card">
-        <div class="card-img-wrap">
-          <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=400&q=80" alt="AI Course"/>
-          <span class="card-badge hot">Hot 🔥</span>
-          <button class="wishlist-btn"><i class="far fa-heart"></i></button>
-          <div class="card-hover-overlay">
-            <a href="#" class="btn-enroll">Enroll Now</a>
-            <a href="#" class="btn-preview">Preview</a>
-          </div>
-        </div>
-        <div class="card-body">
-          <span class="card-category">Artificial Intelligence</span>
-          <h3 class="card-title">ChatGPT & Generative AI Complete Course</h3>
-          <p class="card-instructor"><i class="fas fa-user-tie"></i> Anika Roy</p>
-          <div class="card-rating">
-            <span class="rating-num">4.9</span>
-            <span class="stars">★★★★★</span>
-            <span class="reviews">(31,200)</span>
-          </div>
-          <div class="card-meta">
-            <span><i class="fas fa-clock"></i> 22 hrs</span>
-            <span><i class="fas fa-signal"></i> All Levels</span>
-            <span><i class="fas fa-certificate"></i> Certificate</span>
-          </div>
-          <div class="card-footer">
-            <div class="price-wrap">
-              <span class="price">₹549</span>
-              <span class="price-strike">₹3,999</span>
-              <span class="discount">86% off</span>
-            </div>
-            <button class="btn-cart"><i class="fas fa-cart-plus"></i></button>
+      <div class="dest-card">
+        <img src="https://images.unsplash.com/photo-1568454537842-d933259bb258?w=600&auto=format&fit=crop" alt="Santorini"/>
+        <div class="dest-overlay">
+          <div class="dest-badge">☀️ Summer Pick</div>
+          <div class="dest-info">
+            <h3>Santorini, Greece</h3>
+            <p><i class="fa-solid fa-star"></i> 4.8 · 6,500 trips</p>
+            <span class="dest-price">From ₹94,999</span>
           </div>
         </div>
       </div>
@@ -404,265 +182,319 @@
     </div>
   </section>
 
-  <!-- ===== PROMO BANNERS ===== -->
-  <section class="promo-banners container">
-    <div class="promo-card promo-purple">
-      <div class="promo-text">
-        <h3>SkillKart Pro</h3>
-        <p>Unlimited access to 5,000+ courses for just <strong>₹999/year</strong></p>
-        <a href="#" class="btn-white">Get Pro Access</a>
-      </div>
-      <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=400&q=80" alt="Pro Plan"/>
-    </div>
-    <div class="promo-card promo-orange">
-      <div class="promo-text">
-        <h3>Teach on SkillKart</h3>
-        <p>Share your expertise and earn <strong>up to ₹1 Lakh/month</strong></p>
-        <a href="#" class="btn-white">Start Teaching</a>
-      </div>
-      <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=400&q=80" alt="Teach"/>
-    </div>
-  </section>
-
-  <!-- ===== TOP INSTRUCTORS ===== -->
-  <section class="instructors-section container">
+  <!-- TRIP PACKAGES -->
+  <section class="section section-dark" id="trips">
     <div class="section-header">
-      <h2 class="section-title">🎓 Top <span>Instructors</span></h2>
-      <a href="#" class="view-all">View All <i class="fas fa-arrow-right"></i></a>
+      <p class="eyebrow" style="color:#f97316">Our Packages</p>
+      <h2 style="color:#fff">Curated Trip Packages</h2>
+      <p class="section-sub" style="color:#cbd5e1">All-inclusive vacations crafted for every kind of traveller</p>
     </div>
-    <div class="instructors-grid">
-      <div class="instructor-card">
-        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80" alt="Instructor"/>
-        <div class="instructor-info">
-          <h4>Arjun Sharma</h4>
-          <p>Full Stack Developer</p>
-          <div class="inst-stats">
-            <span><i class="fas fa-star"></i> 4.9</span>
-            <span><i class="fas fa-users"></i> 245K</span>
-            <span><i class="fas fa-book"></i> 18 courses</span>
+
+    <div class="trips-grid">
+
+      <div class="trip-card">
+        <div class="trip-img-wrap">
+          <img src="https://images.unsplash.com/photo-1506197603052-3cc9c3a201bd?w=700&auto=format&fit=crop" alt="Switzerland"/>
+          <span class="trip-badge">⛷️ Adventure</span>
+          <span class="trip-days">7 Days</span>
+        </div>
+        <div class="trip-body">
+          <h3>Swiss Alps Explorer</h3>
+          <p>Cable cars, chocolate fondue, snow-capped peaks & cosy chalets.</p>
+          <div class="trip-meta">
+            <span><i class="fa-solid fa-plane"></i> Flights Incl.</span>
+            <span><i class="fa-solid fa-hotel"></i> 4★ Hotel</span>
+            <span><i class="fa-solid fa-utensils"></i> Meals</span>
           </div>
-          <a href="#" class="btn-follow">Follow</a>
+          <div class="trip-footer">
+            <div class="trip-price"><small>per person</small><strong>₹1,39,999</strong></div>
+            <button class="btn-primary">Book Now</button>
+          </div>
         </div>
       </div>
-      <div class="instructor-card">
-        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80" alt="Instructor"/>
-        <div class="instructor-info">
-          <h4>Priya Nair</h4>
-          <p>UI/UX Designer</p>
-          <div class="inst-stats">
-            <span><i class="fas fa-star"></i> 4.8</span>
-            <span><i class="fas fa-users"></i> 98K</span>
-            <span><i class="fas fa-book"></i> 12 courses</span>
+
+      <div class="trip-card trip-featured">
+        <div class="trip-img-wrap">
+          <img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=700&auto=format&fit=crop" alt="Maldives"/>
+          <span class="trip-badge badge-teal">🌊 Luxury</span>
+          <span class="trip-days">5 Days</span>
+        </div>
+        <div class="trip-body">
+          <div class="featured-label">⭐ Most Popular</div>
+          <h3>Maldives Over-Water Villa</h3>
+          <p>Private villa, coral reefs, sunrise yoga & butler service.</p>
+          <div class="trip-meta">
+            <span><i class="fa-solid fa-plane"></i> Flights Incl.</span>
+            <span><i class="fa-solid fa-hotel"></i> 5★ Villa</span>
+            <span><i class="fa-solid fa-fish"></i> Snorkeling</span>
           </div>
-          <a href="#" class="btn-follow">Follow</a>
+          <div class="trip-footer">
+            <div class="trip-price"><small>per person</small><strong>₹1,89,999</strong></div>
+            <button class="btn-primary">Book Now</button>
+          </div>
         </div>
       </div>
-      <div class="instructor-card">
-        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&q=80" alt="Instructor"/>
-        <div class="instructor-info">
-          <h4>Rahul Mehta</h4>
-          <p>Data Scientist</p>
-          <div class="inst-stats">
-            <span><i class="fas fa-star"></i> 4.9</span>
-            <span><i class="fas fa-users"></i> 310K</span>
-            <span><i class="fas fa-book"></i> 22 courses</span>
+
+      <div class="trip-card">
+        <div class="trip-img-wrap">
+          <img src="https://images.unsplash.com/photo-1516306580123-e6e52b1b7b5f?w=700&auto=format&fit=crop" alt="Safari"/>
+          <span class="trip-badge badge-amber">🦁 Wildlife</span>
+          <span class="trip-days">10 Days</span>
+        </div>
+        <div class="trip-body">
+          <h3>Kenya Safari & Beach</h3>
+          <p>Big Five safaris in Masai Mara + Diani Beach relaxation.</p>
+          <div class="trip-meta">
+            <span><i class="fa-solid fa-plane"></i> Flights Incl.</span>
+            <span><i class="fa-solid fa-tent"></i> Luxury Camp</span>
+            <span><i class="fa-solid fa-binoculars"></i> Game Drives</span>
           </div>
-          <a href="#" class="btn-follow">Follow</a>
+          <div class="trip-footer">
+            <div class="trip-price"><small>per person</small><strong>₹2,49,999</strong></div>
+            <button class="btn-primary">Book Now</button>
+          </div>
         </div>
       </div>
-      <div class="instructor-card">
-        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&q=80" alt="Instructor"/>
-        <div class="instructor-info">
-          <h4>Sneha Kapoor</h4>
-          <p>Digital Marketer</p>
-          <div class="inst-stats">
-            <span><i class="fas fa-star"></i> 4.7</span>
-            <span><i class="fas fa-users"></i> 182K</span>
-            <span><i class="fas fa-book"></i> 9 courses</span>
+
+    </div>
+  </section>
+
+  <!-- PLANNER SECTION -->
+  <section class="section planner-section" id="planner">
+    <div class="planner-left">
+      <p class="eyebrow">Your Personal Assistant</p>
+      <h2>Plan Your Trip<br/>in 3 Simple Steps</h2>
+      <p class="section-sub">Our AI-powered planner builds a full itinerary, finds the best prices, and keeps everything in one place.</p>
+
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <div>
+            <h4>Tell Us Your Dream</h4>
+            <p>Pick destinations, travel dates, budget, and trip style — beach, adventure, city, or culture.</p>
           </div>
-          <a href="#" class="btn-follow">Follow</a>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div>
+            <h4>We Build Your Itinerary</h4>
+            <p>Our planner curates hotels, activities, and transfers tailored exactly to your preferences.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div>
+            <h4>Book & Go!</h4>
+            <p>Confirm in one click. Get all vouchers and live updates in your GoVista travel wallet.</p>
+          </div>
+        </div>
+      </div>
+
+      <a href="#" class="btn-primary btn-lg">Start Planning Free</a>
+    </div>
+
+    <div class="planner-right">
+      <div class="planner-card">
+        <div class="planner-card-header">
+          <i class="fa-solid fa-map-location-dot"></i>
+          <span>Your Itinerary – Bali, 7 Days</span>
+          <span class="pc-badge">Live</span>
+        </div>
+        <div class="itinerary-day">
+          <div class="iday-num">Day 1</div>
+          <div class="iday-details">
+            <strong>Arrival & Seminyak Beach</strong>
+            <p>Airport transfer · Beach hotel check-in · Sunset dinner</p>
+          </div>
+          <span class="iday-check done"><i class="fa-solid fa-check"></i></span>
+        </div>
+        <div class="itinerary-day">
+          <div class="iday-num">Day 2</div>
+          <div class="iday-details">
+            <strong>Ubud Rice Terraces & Monkey Forest</strong>
+            <p>Guided tour · Traditional lunch · Cultural show</p>
+          </div>
+          <span class="iday-check done"><i class="fa-solid fa-check"></i></span>
+        </div>
+        <div class="itinerary-day active-day">
+          <div class="iday-num">Day 3</div>
+          <div class="iday-details">
+            <strong>Mount Batur Sunrise Hike</strong>
+            <p>4 AM start · Summit breakfast · Hot spring soak</p>
+          </div>
+          <span class="iday-check current"><i class="fa-solid fa-location-dot"></i></span>
+        </div>
+        <div class="itinerary-day">
+          <div class="iday-num">Day 4</div>
+          <div class="iday-details">
+            <strong>Nusa Penida Island Hop</strong>
+            <p>Speed boat · Kelingking cliff · Crystal Bay snorkel</p>
+          </div>
+          <span class="iday-check"><i class="fa-regular fa-circle"></i></span>
+        </div>
+        <div class="itinerary-day">
+          <div class="iday-num">Day 5–7</div>
+          <div class="iday-details">
+            <strong>Seminyak Leisure + Departure</strong>
+            <p>Spa · Shopping · Beach club · Airport transfer</p>
+          </div>
+          <span class="iday-check"><i class="fa-regular fa-circle"></i></span>
+        </div>
+        <div class="planner-card-footer">
+          <div class="pc-stat"><i class="fa-solid fa-wallet"></i> Budget Used: ₹32,400 / ₹55,000</div>
+          <div class="pc-progress"><div class="pc-bar" style="width:59%"></div></div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===== TESTIMONIALS ===== -->
-  <section class="testimonials">
-    <div class="container">
-      <h2 class="section-title white-title">💬 What Our <span>Learners Say</span></h2>
-      <div class="testimonials-grid">
-        <div class="testi-card">
-          <div class="testi-top">
-            <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=100&q=80" alt="User"/>
-            <div>
-              <strong>Karan Malhotra</strong>
-              <p>Software Engineer at Google</p>
-              <span class="testi-stars">★★★★★</span>
+  <!-- OFFERS BANNER -->
+  <section class="offers-section" id="offers">
+    <div class="offers-inner">
+      <div class="offer-card offer-1">
+        <img src="https://images.unsplash.com/photo-1488085061387-422e29b40080?w=600&auto=format&fit=crop" alt="Offer"/>
+        <div class="offer-content">
+          <span class="offer-tag">Limited Time</span>
+          <h3>Honeymoon Special</h3>
+          <p>Couples get 20% off + free spa session on any 5-night package.</p>
+          <a href="#" class="btn-primary">Claim Offer</a>
+        </div>
+      </div>
+      <div class="offer-card offer-2">
+        <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=600&auto=format&fit=crop" alt="Offer 2"/>
+        <div class="offer-content">
+          <span class="offer-tag offer-tag-green">Early Bird</span>
+          <h3>Book 60 Days Early</h3>
+          <p>Save up to ₹15,000 on international packages. Offer ends soon.</p>
+          <a href="#" class="btn-primary">View Deals</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section testimonials-section">
+    <div class="section-header">
+      <p class="eyebrow">Happy Travellers</p>
+      <h2>Stories from the Road</h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+        <p>"GoVista planned our Maldives honeymoon flawlessly. Every detail was perfect — the over-water villa, the sunset cruise, even the pillow menu!"</p>
+        <div class="testi-user">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&auto=format&fit=crop&q=80" alt="Priya"/>
+          <div>
+            <strong>Priya & Arjun</strong>
+            <span>Maldives · June 2025</span>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card testi-featured">
+        <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+        <p>"Booked our family trip to Switzerland through GoVista. Kids loved the cable cars, we loved the price — and the support team was incredible at every step."</p>
+        <div class="testi-user">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format&fit=crop&q=80" alt="Rajan"/>
+          <div>
+            <strong>Rajan Mehta</strong>
+            <span>Switzerland · Dec 2025</span>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+        <p>"The AI itinerary builder is magic. I typed 'budget Japan trip, 10 days, anime fan' and got the most perfect plan I could imagine. 10/10!"</p>
+        <div class="testi-user">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&auto=format&fit=crop&q=80" alt="Sneha"/>
+          <div>
+            <strong>Sneha Iyer</strong>
+            <span>Tokyo · Feb 2026</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APP DOWNLOAD BANNER -->
+  <section class="app-banner">
+    <div class="app-banner-bg">
+      <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=1400&auto=format&fit=crop" alt="Nature"/>
+      <div class="app-overlay"></div>
+    </div>
+    <div class="app-content">
+      <div class="app-text">
+        <p class="eyebrow" style="color:#fb923c">Get the App</p>
+        <h2>Travel Smarter<br/>with GoVista App</h2>
+        <p>Real-time flight alerts, offline itineraries, and 24/7 support — all in your pocket.</p>
+        <div class="app-btns">
+          <a href="#" class="app-store-btn"><i class="fa-brands fa-apple"></i><div><small>Download on the</small><strong>App Store</strong></div></a>
+          <a href="#" class="app-store-btn"><i class="fa-brands fa-google-play"></i><div><small>Get it on</small><strong>Google Play</strong></div></a>
+        </div>
+      </div>
+      <div class="app-phone">
+        <div class="phone-mock">
+          <div class="phone-screen">
+            <div class="phone-header">
+              <span class="logo-text" style="font-size:1rem">Go<span class="logo-accent">Vista</span></span>
+              <i class="fa-solid fa-bell"></i>
+            </div>
+            <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=300&auto=format&fit=crop" alt="App"/>
+            <div class="phone-card">
+              <p style="font-weight:600;font-size:.85rem">🛫 Bali Trip</p>
+              <p style="font-size:.75rem;color:#64748b">Departs in 2 days · 3 alerts</p>
+              <div class="phone-progress"><div style="width:75%"></div></div>
             </div>
           </div>
-          <p class="testi-text">"SkillKart completely transformed my career! The React course was incredibly detailed and practical. Got placed at Google within 3 months of completing it."</p>
-        </div>
-        <div class="testi-card">
-          <div class="testi-top">
-            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&q=80" alt="User"/>
-            <div>
-              <strong>Divya Reddy</strong>
-              <p>UX Designer at Flipkart</p>
-              <span class="testi-stars">★★★★★</span>
-            </div>
-          </div>
-          <p class="testi-text">"The Figma Masterclass on SkillKart is hands down the best design course I've taken. Clear, structured, and full of real projects I could show to employers."</p>
-        </div>
-        <div class="testi-card">
-          <div class="testi-top">
-            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&q=80" alt="User"/>
-            <div>
-              <strong>Aarav Patel</strong>
-              <p>Data Analyst at Amazon</p>
-              <span class="testi-stars">★★★★★</span>
-            </div>
-          </div>
-          <p class="testi-text">"I was a complete beginner in Python. After the Data Science bootcamp on SkillKart, I cracked my Amazon interview. Truly life-changing at ₹599!"</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===== APP DOWNLOAD ===== -->
-  <section class="app-section container">
-    <div class="app-text">
-      <h2>Learn Anywhere, Anytime<br/>with the <span>SkillKart App</span></h2>
-      <p>Download our app and access your courses offline on iOS and Android</p>
-      <ul class="app-features">
-        <li><i class="fas fa-check-circle"></i> Learn offline without internet</li>
-        <li><i class="fas fa-check-circle"></i> Track your progress & streaks</li>
-        <li><i class="fas fa-check-circle"></i> Get push notifications for new deals</li>
-        <li><i class="fas fa-check-circle"></i> Certificate sharing on LinkedIn</li>
-      </ul>
-      <div class="app-btns">
-        <a href="#" class="app-btn"><i class="fab fa-apple"></i><div><small>Download on</small><strong>App Store</strong></div></a>
-        <a href="#" class="app-btn"><i class="fab fa-google-play"></i><div><small>Get it on</small><strong>Google Play</strong></div></a>
-      </div>
-    </div>
-    <div class="app-img">
-      <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=500&q=80" alt="SkillKart App"/>
-    </div>
-  </section>
-
-  <!-- ===== NEWSLETTER ===== -->
-  <section class="newsletter">
-    <div class="container newsletter-inner">
-      <div class="newsletter-text">
-        <h3>📧 Get Exclusive Deals in Your Inbox</h3>
-        <p>Subscribe and get ₹200 OFF on your first course purchase</p>
-      </div>
-      <div class="newsletter-form">
-        <input type="email" placeholder="Enter your email address"/>
-        <button>Subscribe Now</button>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== FOOTER ===== -->
+  <!-- FOOTER -->
   <footer class="footer">
-    <div class="container footer-grid">
+    <div class="footer-top">
       <div class="footer-brand">
-        <div class="footer-logo">🛒 Skill<span>Kart</span></div>
-        <p>India's #1 online skill learning platform. Learn from the best, build the future.</p>
+        <div class="nav-logo" style="margin-bottom:1rem">
+          <span class="logo-icon"><i class="fa-solid fa-earth-americas"></i></span>
+          <span class="logo-text">Go<span class="logo-accent">Vista</span></span>
+        </div>
+        <p>Making extraordinary travel accessible to everyone, everywhere.</p>
         <div class="social-links">
-          <a href="#"><i class="fab fa-facebook-f"></i></a>
-          <a href="#"><i class="fab fa-instagram"></i></a>
-          <a href="#"><i class="fab fa-twitter"></i></a>
-          <a href="#"><i class="fab fa-youtube"></i></a>
-          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-youtube"></i></a>
         </div>
       </div>
-      <div class="footer-col">
-        <h4>Company</h4>
-        <ul>
-          <li><a href="#">About Us</a></li>
-          <li><a href="#">Careers</a></li>
-          <li><a href="#">Blog</a></li>
-          <li><a href="#">Press</a></li>
-          <li><a href="#">Affiliates</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Support</h4>
-        <ul>
-          <li><a href="#">Help Center</a></li>
-          <li><a href="#">Contact Us</a></li>
-          <li><a href="#">Refund Policy</a></li>
-          <li><a href="#">Privacy Policy</a></li>
-          <li><a href="#">Terms of Use</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Top Categories</h4>
-        <ul>
-          <li><a href="#">Web Development</a></li>
-          <li><a href="#">Data Science</a></li>
-          <li><a href="#">UI/UX Design</a></li>
-          <li><a href="#">Digital Marketing</a></li>
-          <li><a href="#">Cybersecurity</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Contact</h4>
-        <ul class="footer-contact">
-          <li><i class="fas fa-phone"></i> +91 98765 43210</li>
-          <li><i class="fas fa-envelope"></i> support@skillkart.in</li>
-          <li><i class="fas fa-map-marker-alt"></i> Bengaluru, India</li>
-        </ul>
-        <div class="footer-payments">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Mastercard-logo.svg/200px-Mastercard-logo.svg.png" alt="Mastercard" height="24"/>
-          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Visa_Inc._logo.svg/200px-Visa_Inc._logo.svg.png" alt="Visa" height="20"/>
-          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/UPI-Logo-vector.svg/200px-UPI-Logo-vector.svg.png" alt="UPI" height="22"/>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h5>Explore</h5>
+          <a href="#">Destinations</a>
+          <a href="#">Trip Packages</a>
+          <a href="#">Honeymoon</a>
+          <a href="#">Adventure Tours</a>
+        </div>
+        <div class="footer-col">
+          <h5>Company</h5>
+          <a href="#">About Us</a>
+          <a href="#">Blog</a>
+          <a href="#">Careers</a>
+          <a href="#">Press</a>
+        </div>
+        <div class="footer-col">
+          <h5>Support</h5>
+          <a href="#">Help Centre</a>
+          <a href="#">Contact Us</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
         </div>
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2025 SkillKart India Pvt. Ltd. All rights reserved. | Made with ❤️ in India</p>
+      <p>© 2026 GoVista Travel Pvt. Ltd. All rights reserved.</p>
+      <p>Made with ❤️ for explorers everywhere</p>
     </div>
   </footer>
 
-  <!-- ===== BACK TO TOP ===== -->
-  <a href="#" class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></a>
-
-  <script>
-    // Countdown Timer
-    let total = 8 * 3600 + 34 * 60 + 21;
-    setInterval(() => {
-      total--;
-      if (total < 0) total = 0;
-      document.getElementById('hours').textContent = String(Math.floor(total / 3600)).padStart(2, '0');
-      document.getElementById('mins').textContent = String(Math.floor((total % 3600) / 60)).padStart(2, '0');
-      document.getElementById('secs').textContent = String(total % 60).padStart(2, '0');
-    }, 1000);
-
-    // Filter tabs
-    document.querySelectorAll('.filter-btn').forEach(btn => {
-      btn.addEventListener('click', function() {
-        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-        this.classList.add('active');
-      });
-    });
-
-    // Wishlist toggle
-    document.querySelectorAll('.wishlist-btn').forEach(btn => {
-      btn.addEventListener('click', function() {
-        const icon = this.querySelector('i');
-        icon.classList.toggle('far');
-        icon.classList.toggle('fas');
-        this.style.color = icon.classList.contains('fas') ? '#e53e3e' : '#333';
-      });
-    });
-
-    // Back to top
-    window.addEventListener('scroll', () => {
-      const btn = document.getElementById('backToTop');
-      btn.style.opacity = window.scrollY > 300 ? '1' : '0';
-    });
-  </script>
 </body>
 </html>
